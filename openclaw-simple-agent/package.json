@@ -1,0 +1,26 @@
+{
+  "name": "openclaw-simple-agent",
+  "version": "1.0.0",
+  "description": "OpenClaw-inspired AI agent - No API key required, Vercel & GitHub ready",
+  "main": "api/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build complete'",
+    "start": "node src/cli.js",
+    "test": "node test/basic.test.js"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "openclaw",
+    "vercel",
+    "serverless"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@vercel/node": "^3.0.0"
+  }
+}
